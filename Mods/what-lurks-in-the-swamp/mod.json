@@ -1,10 +1,10 @@
 {
-	"name": "What Lurks in the Swamp",
-	"description": "Custom scenario by TaxMex featuring Cradle (map version 1.0).",
-	"author": "TaxMex",
-	"version": "1.0.2",
-	"modType": "Maps",
-	"depends": [
+	"name" : "What Lurks in the Swamp",
+	"description" : "Custom scenario by TaxMex featuring Cradle (map version 1.0).",
+	"author" : "TaxMex",
+	"version" : "1.0.2",
+	"modType" : "Maps",
+	"depends" : [
 		"cradle-town",
 		"hota",
 		"hota.artifacts",
@@ -21,12 +21,12 @@
 		"hota.neutralcreatures",
 		"hota.wastelandterrain"
 	],
-	"keepDisabled": true,
-	"compatibility": {
-		"min": "1.8.0"
+	"keepDisabled" : true,
+	"compatibility" : {
+		"min" : "1.8.0"
 	},
-	"polish": {
-		"name": "What Lurks in the Swamp",
-		"description": "Scenariusz autorstwa TaxMexa z miastem Cradle (wersja mapy 1.0)."
+	"polish" : {
+		"name" : "What Lurks in the Swamp",
+		"description" : "Scenariusz autorstwa TaxMexa z miastem Cradle (wersja mapy 1.0)."
 	}
 }

@@ -1,10 +1,10 @@
 {
-	"name": "The Gates of Madness",
-	"description": "Custom scenario by TaxMex featuring Nevermore (map version 1.10). Includes the No Keys variant.",
-	"author": "TaxMex",
-	"version": "1.0.2",
-	"modType": "Maps",
-	"depends": [
+	"name" : "The Gates of Madness",
+	"description" : "Custom scenario by TaxMex featuring Nevermore (map version 1.10). Includes the No Keys variant.",
+	"author" : "TaxMex",
+	"version" : "1.0.2",
+	"modType" : "Maps",
+	"depends" : [
 		"hota",
 		"hota.artifacts",
 		"hota.bulwark",
@@ -19,12 +19,12 @@
 		"hota.neutralcreatures",
 		"nevermore-town"
 	],
-	"keepDisabled": true,
-	"compatibility": {
-		"min": "1.8.0"
+	"keepDisabled" : true,
+	"compatibility" : {
+		"min" : "1.8.0"
 	},
-	"polish": {
-		"name": "The Gates of Madness",
-		"description": "Scenariusz autorstwa TaxMexa z miastem Nevermore (wersja mapy 1.10). Zawiera wariant No Keys."
+	"polish" : {
+		"name" : "The Gates of Madness",
+		"description" : "Scenariusz autorstwa TaxMexa z miastem Nevermore (wersja mapy 1.10). Zawiera wariant No Keys."
 	}
 }
