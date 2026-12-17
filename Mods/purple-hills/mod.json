@@ -1,0 +1,27 @@
+{
+	"name": "Purple Hills",
+	"description": "Custom scenario by TaxMex featuring Nevermore (map version 1.5).",
+	"author": "TaxMex",
+	"version": "1.0.2",
+	"modType": "Maps",
+	"depends": [
+		"hota",
+		"hota.bulwark",
+		"hota.cove",
+		"hota.factory",
+		"hota.highlandsterrain",
+		"hota.interference",
+		"hota.mapdecorations",
+		"hota.mapobjects",
+		"hota.wastelandterrain",
+		"nevermore-town"
+	],
+	"keepDisabled": true,
+	"compatibility": {
+		"min": "1.8.0"
+	},
+	"polish": {
+		"name": "Purple Hills",
+		"description": "Scenariusz autorstwa TaxMexa z miastem Nevermore (wersja mapy 1.5)."
+	}
+}

@@ -1,0 +1,15 @@
+{
+	"name": "TaxMex Maps",
+	"description": "Custom scenarios by TaxMex. Enable individual scenario submods below; each has its own dependencies.",
+	"author": "TaxMex",
+	"version": "1.0.2",
+	"modType": "Maps",
+	"depends": [],
+	"compatibility": {
+		"min": "1.8.0"
+	},
+	"polish": {
+		"name": "Mapy TaxMexa",
+		"description": "Scenariusze autorstwa TaxMexa. Włącz wybrane submody map; każdy ma własne zależności."
+	}
+}

@@ -1,0 +1,45 @@
+{
+	"name": "Course of Chaos",
+	"description": "Custom scenario by TaxMex featuring Abyss (map version 1.1). Includes the Allies variant.",
+	"author": "TaxMex",
+	"version": "1.0.2",
+	"modType": "Maps",
+	"depends": [
+		"abyss-town",
+		"abyss-town.bonuses icons",
+		"abyss-town.changed banks",
+		"abyss-town.new battle music",
+		"hota",
+		"hota.airship",
+		"hota.artifacts",
+		"hota.bulwark",
+		"hota.cannon",
+		"hota.cove",
+		"hota.factory",
+		"hota.heroes",
+		"hota.highlandsterrain",
+		"hota.interference",
+		"hota.mapdecorations",
+		"hota.mapobjects",
+		"hota.terrainoverlays",
+		"hota.wastelandterrain",
+		"newtown-terrains",
+		"newtown-terrains.deadlandterrain",
+		"newtown-terrains.fieldgloryterrain",
+		"newtown-terrains.fierylandterrain",
+		"newtown-terrains.heatherthicket",
+		"newtown-terrains.icelandterrain",
+		"newtown-terrains.meadlandterrain",
+		"newtown-terrains.shallowsterrain",
+		"newtown-terrains.stardustterrain",
+		"newtown-terrains.terraceland"
+	],
+	"keepDisabled": true,
+	"compatibility": {
+		"min": "1.8.0"
+	},
+	"polish": {
+		"name": "Course of Chaos",
+		"description": "Scenariusz autorstwa TaxMexa z miastem Abyss (wersja mapy 1.1). Zawiera wariant Allies."
+	}
+}

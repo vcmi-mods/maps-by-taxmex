@@ -1,0 +1,41 @@
+{
+	"name": "Drowned Catacombs",
+	"description": "Custom scenario by TaxMex featuring Abyss (map version 1.1).",
+	"author": "TaxMex",
+	"version": "1.0.2",
+	"modType": "Maps",
+	"depends": [
+		"abyss-town",
+		"hota",
+		"hota.artifacts",
+		"hota.bulwark",
+		"hota.cannon",
+		"hota.cove",
+		"hota.factory",
+		"hota.heroes",
+		"hota.highlandsterrain",
+		"hota.interference",
+		"hota.mapdecorations",
+		"hota.mapobjects",
+		"hota.neutralcreatures",
+		"hota.neutralcreatures.ancientaltar",
+		"hota.terrainoverlays",
+		"hota.wastelandterrain",
+		"newtown-terrains",
+		"newtown-terrains.deadlandterrain",
+		"newtown-terrains.fieldgloryterrain",
+		"newtown-terrains.icelandterrain",
+		"newtown-terrains.plateaulandterrain",
+		"newtown-terrains.shallowsterrain",
+		"newtown-terrains.spoiledland",
+		"newtown-terrains.stardustterrain"
+	],
+	"keepDisabled": true,
+	"compatibility": {
+		"min": "1.8.0"
+	},
+	"polish": {
+		"name": "Drowned Catacombs",
+		"description": "Scenariusz autorstwa TaxMexa z miastem Abyss (wersja mapy 1.1)."
+	}
+}

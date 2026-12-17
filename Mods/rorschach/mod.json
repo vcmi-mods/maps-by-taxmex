@@ -1,0 +1,32 @@
+{
+	"name": "Rorschach",
+	"description": "Custom scenario by TaxMex featuring Cradle (map version 1.13).",
+	"author": "TaxMex",
+	"version": "1.0.2",
+	"modType": "Maps",
+	"depends": [
+		"cradle-town",
+		"hota",
+		"hota.artifacts",
+		"hota.bulwark",
+		"hota.cannon",
+		"hota.cove",
+		"hota.factory",
+		"hota.heroes",
+		"hota.highlandsterrain",
+		"hota.interference",
+		"hota.mapdecorations",
+		"hota.mapobjects",
+		"hota.mapsupport",
+		"hota.terrainoverlays",
+		"hota.wastelandterrain"
+	],
+	"keepDisabled": true,
+	"compatibility": {
+		"min": "1.8.0"
+	},
+	"polish": {
+		"name": "Rorschach",
+		"description": "Scenariusz autorstwa TaxMexa z miastem Cradle (wersja mapy 1.13)."
+	}
+}
