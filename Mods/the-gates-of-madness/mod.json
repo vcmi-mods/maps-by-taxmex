@@ -2,7 +2,12 @@
 	"name" : "The Gates of Madness",
 	"description" : "Custom scenario by TaxMex featuring Nevermore (map version 1.10). Includes the No Keys variant.",
 	"author" : "TaxMex",
-	"version" : "1.0.2",
+	"version" : "1.0.3",
+	"changelog" : {
+		"1.0.3" : [
+			"Update scenario compatibility for Rift (Nevermore) 1.2.0; preserve existing map fixes."
+		]
+	},
 	"modType" : "Maps",
 	"depends" : [
 		"hota",

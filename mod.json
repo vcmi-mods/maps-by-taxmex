@@ -2,7 +2,12 @@
 	"name" : "TaxMex Maps",
 	"description" : "Custom scenarios by TaxMex. Enable individual scenario submods below; each has its own dependencies.",
 	"author" : "TaxMex",
-	"version" : "1.0.2",
+	"version" : "1.0.3",
+	"changelog" : {
+		"1.0.3" : [
+			"Update scenario compatibility for Rift (Nevermore) 1.2.0; preserve existing map fixes."
+		]
+	},
 	"modType" : "Maps",
 	"depends" : [],
 	"compatibility" : {

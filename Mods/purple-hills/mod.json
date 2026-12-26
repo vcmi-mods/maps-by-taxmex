@@ -2,7 +2,12 @@
 	"name" : "Purple Hills",
 	"description" : "Custom scenario by TaxMex featuring Nevermore (map version 1.5).",
 	"author" : "TaxMex",
-	"version" : "1.0.2",
+	"version" : "1.0.3",
+	"changelog" : {
+		"1.0.3" : [
+			"Update scenario compatibility for Rift (Nevermore) 1.2.0; preserve existing map fixes."
+		]
+	},
 	"modType" : "Maps",
 	"depends" : [
 		"hota",
